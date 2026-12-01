@@ -12,4 +12,4 @@ https://rickandmortyapi.com/api/character?page=
 
 ## Live site
 
-https://github.com/MiquelleW/character-pages
+https://miquellew.github.io/character-pages/
